@@ -1,0 +1,10 @@
+python-dotenv
+groq
+faiss-cpu
+langchain
+langchain-community
+langchain-huggingface
+sentence-transformers
+pymupdf
+python-docx
+tqdm
